@@ -232,7 +232,7 @@ class ToastMachine:
 
 class PesterToast(QtWidgets.QWidget, DefaultToast):
     def __init__(self, machine, title, msg, icon, time=3000, parent=None):
-        # FIXME: Not sure how this works exactly either xd, can't we init the parents seperately?
+        # FIXME: Not sure how this works exactly either xd, can't we init the parents separately?
         kwds = {
             "parent": parent,
             "machine": machine,
